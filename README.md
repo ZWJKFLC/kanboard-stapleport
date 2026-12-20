@@ -42,3 +42,5 @@ Live mode requires SP_MODE=live, a separate database and a verified treasury. It
 The bundled checkout is ready to use. To test and rebuild, run `npm ci && npm test && npm run build` in `ui`. To check scope, open a second public board and confirm that the button is absent. Disable public sharing on the selected project and submit a previously loaded form. It should return 404 and create no order.
 
 ISC license. See [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY.txt).
+
+Need help with setup or a test payment? Use `/ask` in [Collect support on Discord](https://discord.gg/R2mCNM9GgT). Keep keys, checkout links and customer details private.
