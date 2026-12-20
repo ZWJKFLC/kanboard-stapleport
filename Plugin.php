@@ -67,7 +67,7 @@ class Plugin extends Base
     public function getPluginName() { return 'Stapleport'; }
     public function getPluginDescription() { return 'Accept fixed sponsorships on one public Kanboard project with Stapleport Collect.'; }
     public function getPluginAuthor() { return 'Stapleport'; }
-    public function getPluginVersion() { return '1.0.0'; }
+    public function getPluginVersion() { return '1.0.1'; }
     public function getPluginHomepage() { return 'https://github.com/ZWJKFLC/kanboard-stapleport'; }
     public function getCompatibleVersion() { return '>=1.2.59'; }
 }

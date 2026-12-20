@@ -6,7 +6,7 @@ This optional contribution never changes tasks, adds members, unlocks access or 
 
 ## Installation
 
-1. Use Kanboard 1.2.59 or later, 64-bit PHP 8.2+ with cURL and PDO SQLite, and an HTTPS origin. Tested with Kanboard 1.2.59 and PHP 8.3.27. Download [Stapleport-1.0.0.zip](https://github.com/ZWJKFLC/kanboard-stapleport/releases/download/v1.0.0/Stapleport-1.0.0.zip) and extract it into the Kanboard plugins directory. Check that the entry point is `plugins/Stapleport/Plugin.php` and that Stapleport appears under installed plugins.
+1. Use Kanboard 1.2.59 or later, 64-bit PHP 8.2+ with cURL and PDO SQLite, and an HTTPS origin. Tested with Kanboard 1.2.59 and PHP 8.3.27. Download [Stapleport-1.0.1.zip](https://github.com/ZWJKFLC/kanboard-stapleport/releases/download/v1.0.1/Stapleport-1.0.1.zip) and extract it into the Kanboard plugins directory. Check that the entry point is `plugins/Stapleport/Plugin.php` and that Stapleport appears under installed plugins.
 2. Choose **one active project already intended for public sharing**. Check its content before enabling public access in project settings. Anyone with the sharing URL may see the public board. The plugin never turns sharing on. Copy the numeric project ID from the internal project URL. Do not put the sharing token in configuration.
 3. Create an empty SQLite file in a dedicated private directory outside the web root. Give the PHP service account exclusive read and write access to both the file and directory. Set the PHP worker environment and restart the worker. Replace the example ID, origin, path and public recipient address. Never supply a private key or seed.
 
